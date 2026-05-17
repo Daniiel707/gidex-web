@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gidex.company/sitemap.xml
